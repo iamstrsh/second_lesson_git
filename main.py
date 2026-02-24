@@ -1,1 +1,1 @@
-print('Hi, PyCharm')
+print('Hello, PyCharm')
